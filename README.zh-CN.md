@@ -24,7 +24,7 @@
   </tr>
 </table>
 
-<p align="center"><b>80</b> 项研究 &nbsp;·&nbsp; <b>8</b> 条产业动态 &nbsp;·&nbsp; <b>8</b> 个基准 &nbsp;·&nbsp; <b>9</b> 篇综述</p>
+<p align="center"><b>86</b> 项研究 &nbsp;·&nbsp; <b>8</b> 条产业动态 &nbsp;·&nbsp; <b>8</b> 个基准 &nbsp;·&nbsp; <b>9</b> 篇综述</p>
 
 <a id="overview"></a>
 
@@ -55,21 +55,21 @@
 ## 🔥 每周精选
 
 <!-- WEEKLY_HIGHLIGHTS -->
-- **NeuRobot: Self-Discovery-Driven Policy Evolution for Robot Manipulation with a Fully Autonomous Practice Loop** (2026-12-07) · *arXiv preprint* · `L2 Self-Improving` `paper` ![Closed-source](https://img.shields.io/badge/Closed--source-d73a49?style=flat-square) ![Real-machine](https://img.shields.io/badge/Real--machine-0969da?style=flat-square) ![Simulation](https://img.shields.io/badge/Simulation-8250df?style=flat-square). [Paper](https://arxiv.org/abs/2612.10197) · [Project](https://metarobo.github.io/NeuRobot/)<br>
-  <sub><b>作者:</b> Huaiyuan Xu, Junliang Chen, Yixiong Jing, Hao Lu, Sixu Lin, Xuebin Sun, Yi Wang, Brian Sheil, Guangming Wang, Lap-Pui Chau</sub><br>
-  NeuRobot 把宽泛指令转成适合当前场景的练习任务。视觉语言模型既出题，也观看执行视频判断是否完成，通过验证的轨迹用于训练机器人策略。作者报告，在八项真机任务上，π0.5 策略的平均成功率相对提高了 34.5%。
-- **R²SI: Recursive Robot Self-Improvement for Generalizable Embodied Agents** (2026-12-07) · *arXiv preprint* · `L2 Self-Improving` `paper` ![Open-source](https://img.shields.io/badge/Open--source-2ea44f?style=flat-square) ![Simulation](https://img.shields.io/badge/Simulation-8250df?style=flat-square). [Paper](https://arxiv.org/abs/2612.11024) · [Project](https://r2si.worldscape.io/) · [Code](https://github.com/manifoldai-research/R2SI)<br>
-  <sub><b>作者:</b> Honglin Zhang, Xvyuan Liu, Zhaolu Wang, Wentao Jiang, Zhiheng Zheng, Yuwei Du, Chunjia Zhu, Zinuo Zhang, Changxi Wen, Shengyuan Wang, Xiaoqian Qi, Xin Jin, Zhaokun Yue, Haisheng Su, Wei Wu, Fengli Xu, Chen Gao, Yong Li</sub><br>
-  R²SI 根据执行轨迹修订跨任务共享的指令、Python 工具和运行设置，模型权重保持固定。在未参与修订和版本选择的八项任务上，成功率为 60%。另一组迁移实验使用仿真 Panda 机械臂，十项 RoboCasa365 任务的成功率从 62% 升至 72%。
-- **Recursive Self-Improvement in Embodied Agents: What the Robot Experiments Show** (2026-12-04) · *arXiv preprint* · `L0 Embodied` `survey`. [Paper](https://arxiv.org/abs/2612.06775)<br>
-  <sub><b>作者:</b> Zhaoqing He, Hang Li, Xian Pu, Li Wang</sub><br>
-  这篇综述追问：机器人改过自己的学习流程后，能否用同样的资源学到更多？作者逐项梳理实验实际改变了什么、用什么作对照，并建议从相同起点比较新旧流程，同时记录真机占用时间、重置次数、人工协助，以及已学任务是否退步。
-- **LoopEngine: Recursive Self-Improvement of Generalist Robot Policies from Deployment Rollouts** (2026-12-03) · *arXiv preprint* · `L2 Self-Improving` `paper` ![Open-source](https://img.shields.io/badge/Open--source-2ea44f?style=flat-square) ![Real-machine](https://img.shields.io/badge/Real--machine-0969da?style=flat-square) ![Simulation](https://img.shields.io/badge/Simulation-8250df?style=flat-square). [Paper](https://arxiv.org/abs/2612.06147) · [Project](https://bofangjia.github.io/LoopEngine/) · [Code](https://github.com/BofangJia/LoopEngine)<br>
-  <sub><b>作者:</b> Bofang Jia, Runxu He, Xinyang Song, Fengyin Ke, Jingbo Gao, Qi Zhang, Wei Xiao, Zhenyu Wu, Haichao Liu, Haoqian Wang, Shizhe Zhang, Jingsong Liang, Yingqi Zheng, Peizhi Tang, Minghui Lin, Yuquan Xue, Xiaofeng Wang, Zheng Zhu, Wanhua Li, Ziwei Wang</sub><br>
-  LoopEngine 用机器人部署时自己采集的轨迹训练策略。它先模仿成功尝试，再将试验结果与同组及上一轮的结果比较，让失败也能提供训练信号。更新后的策略负责采集下一批经验。作者在仿真和真机操作中评估了这个循环。
-- **Why Stop at Software? Recursive Self-Improvement Reaches Robot Hardware** (2026-11-29) · *arXiv preprint* · `L2 Self-Improving` `paper` ![Closed-source](https://img.shields.io/badge/Closed--source-d73a49?style=flat-square) ![Real-machine](https://img.shields.io/badge/Real--machine-0969da?style=flat-square) ![Simulation](https://img.shields.io/badge/Simulation-8250df?style=flat-square). [Paper](https://arxiv.org/abs/2611.39816)<br>
-  <sub><b>作者:</b> Yida Yang, Ao Zhou, Wei He, Guang Chen</sub><br>
-  HardwareRSI 根据操作失败的反馈重新设计机构或传感器，再次尝试任务。在 HardwareRSI-Bench 的 36 项仿真任务中，系统完成了 33 项，其中 30 项在改造硬件后才成功。另一次真机实验中，机器人第一次没能提起箱子，系统据此设计夹爪套，装上后成功提起。
+- **GigaBrain-R0: Recursive Self-Improvement-Empowered Online RL for Precise Robotic Manipulation** (2026-12-16) · *arXiv preprint* · `L2 Self-Improving` `paper` ![Closed-source](https://img.shields.io/badge/Closed--source-d73a49?style=flat-square) ![Real-machine](https://img.shields.io/badge/Real--machine-0969da?style=flat-square). [Paper](https://arxiv.org/abs/2612.26856) · [Project](https://gigaai.cc/blog/gigabrain-r0)<br>
+  <sub><b>作者:</b> GigaBrain Team, Angen Ye, Guan Huang, Hengyu Zhong, Kai Liu, Lv Feng, Pengfei Yi, Weijie Ke, Xiaofeng Wang, Xinze Chen, Yang Wang, Yifei Nie, Yun Ye, Zheng Zhu</sub><br>
+  GigaBrain-R0 固定 VLA 与进度估计模块，用真机交互训练轻量的 actor-critic。在自主训练设置中，固定的监督模型负责判断结果与重置。五项精细操作任务的在线训练中，各次运行首次取得连续十次成功是在第 27 至 49 个回合之间。
+- **RehearseBot: Specification-Grounded Rehearsal in Physical Sandboxes for Agentic Manipulation** (2026-12-15) · *arXiv preprint* · `L1 Adaptive` `paper` ![Closed-source](https://img.shields.io/badge/Closed--source-d73a49?style=flat-square) ![Simulation](https://img.shields.io/badge/Simulation-8250df?style=flat-square). [Paper](https://arxiv.org/abs/2612.24939)<br>
+  <sub><b>作者:</b> Jixin Yan, Simon Sinong Zhan, Yiyan Peng, Feishi Wang, Changhe Chen, Xiangyu Shi, Philip Wang, Ruohan Zhang, Manling Li, Qi Zhu</sub><br>
+  RehearseBot 在场景的仿真副本中预演程序，根据反馈修复后再执行。在八项长时序仿真任务上，完整系统成功率为 75%，最强对照为 40%。论文设计了可跨回合保留修复方案的技能库，但明确说明尚未评估技能复用。L1 对应实验验证的回合内适应。
+- **ARISE: Rehearsing Robot Actions with a Self-Evolving Stage-Structured Skill Tree** (2026-12-15) · *arXiv preprint* · `L2 Self-Improving` `paper` ![Closed-source](https://img.shields.io/badge/Closed--source-d73a49?style=flat-square) ![Real-machine](https://img.shields.io/badge/Real--machine-0969da?style=flat-square) ![Simulation](https://img.shields.io/badge/Simulation-8250df?style=flat-square). [Paper](https://arxiv.org/abs/2612.24235)<br>
+  <sub><b>作者:</b> Mu Huang, Yubin Hu, Liangjun Xing, Kerui Ren, Tao Lu, Bo Dai, Yinghao Xu</sub><br>
+  ARISE 从轨迹中定位操作失败的阶段，修订该阶段跨任务共享的技能说明，验证后保留。离线更新三轮后，冻结策略在 RoboTwin 2.0 Hard 上的成功率提升了 17.4 个百分点。作者还在 Franka FR3 真机上测试了技能树迁移。
+- **Self-Shot In-Context Learning for Robot-Use Agents** (2026-12-12) · *arXiv preprint* · `L2 Self-Improving` `paper` ![Open-source](https://img.shields.io/badge/Open--source-2ea44f?style=flat-square) ![Real-machine](https://img.shields.io/badge/Real--machine-0969da?style=flat-square) ![Simulation](https://img.shields.io/badge/Simulation-8250df?style=flat-square). [Paper](https://arxiv.org/abs/2612.20074) · [Project](https://ai-nuts.github.io/self-shot/) · [Code](https://github.com/ai-nuts/self-shot-code)<br>
+  <sub><b>作者:</b> Qihao Zhao, Zeyang Guan, Yangyu Huang, Yalun Dai, Lingao Xiao, Rui Gong, Haozhe Du, Xuehui Yu, Hao Li, Yunqi Cao, Luming Zhan, Ye Lu, Haowen Bai, Scarlett Li, Kim-Hui Yap</sub><br>
+  Self-Shot 从执行轨迹中找出成功的夹爪交互片段，即使整个回合失败也能留下示范。后续尝试可以更新或淘汰这些示范，模型权重保持固定。在 42 项 RoboDojo 仿真任务上，计入最初尚无示范的尝试后，平均进度分从 40.9 升至 53.8。
+- **Thinker-RSI: A Self-Improving Agentic Harness for Humanoid Robot** (2026-12-11) · *arXiv preprint* · `L2 Self-Improving` `paper` ![Closed-source](https://img.shields.io/badge/Closed--source-d73a49?style=flat-square) ![Real-machine](https://img.shields.io/badge/Real--machine-0969da?style=flat-square) ![Simulation](https://img.shields.io/badge/Simulation-8250df?style=flat-square). [Paper](https://arxiv.org/abs/2612.18668) · [Project](https://thinkercosmos.ubtrobot.com/thinker-rsi/)<br>
+  <sub><b>作者:</b> Thinker Team, Peng Gao, Jichao Jiao, Wenhao Li, Chen Liao, Daqin Luo, Zihao Mao, Baiyu Pan, Xiao Ren, Jiyuan Wang, Yiming Wang, Xiongwei Zhao, Yu Zheng</sub><br>
+  Thinker-RSI 利用执行记录修订技能选择与失败恢复策略，另用执行反馈改进底层策略。实验覆盖仿真与优必选人形机器人，论文区分了技能调度和动作执行两个改进对象。
 
 <a id="research"></a>
 
@@ -178,6 +178,9 @@ _本组按照发生持久变化、并能在后续任务中继续使用的系统�
 
 _收录模型、策略或世界模型的持久更新；当主要改进对象是学习参数或决策规则时归入此类。_
 
+- **GigaBrain-R0: Recursive Self-Improvement-Empowered Online RL for Precise Robotic Manipulation** (2026-12-16) · *arXiv preprint* · `L2 Self-Improving` `paper` ![Closed-source](https://img.shields.io/badge/Closed--source-d73a49?style=flat-square) ![Real-machine](https://img.shields.io/badge/Real--machine-0969da?style=flat-square). [Paper](https://arxiv.org/abs/2612.26856) · [Project](https://gigaai.cc/blog/gigabrain-r0)<br>
+  <sub><b>作者:</b> GigaBrain Team, Angen Ye, Guan Huang, Hengyu Zhong, Kai Liu, Lv Feng, Pengfei Yi, Weijie Ke, Xiaofeng Wang, Xinze Chen, Yang Wang, Yifei Nie, Yun Ye, Zheng Zhu</sub><br>
+  GigaBrain-R0 固定 VLA 与进度估计模块，用真机交互训练轻量的 actor-critic。在自主训练设置中，固定的监督模型负责判断结果与重置。五项精细操作任务的在线训练中，各次运行首次取得连续十次成功是在第 27 至 49 个回合之间。
 - **LoopEngine: Recursive Self-Improvement of Generalist Robot Policies from Deployment Rollouts** (2026-12-03) · *arXiv preprint* · `L2 Self-Improving` `paper` ![Open-source](https://img.shields.io/badge/Open--source-2ea44f?style=flat-square) ![Real-machine](https://img.shields.io/badge/Real--machine-0969da?style=flat-square) ![Simulation](https://img.shields.io/badge/Simulation-8250df?style=flat-square). [Paper](https://arxiv.org/abs/2612.06147) · [Project](https://bofangjia.github.io/LoopEngine/) · [Code](https://github.com/BofangJia/LoopEngine)<br>
   <sub><b>作者:</b> Bofang Jia, Runxu He, Xinyang Song, Fengyin Ke, Jingbo Gao, Qi Zhang, Wei Xiao, Zhenyu Wu, Haichao Liu, Haoqian Wang, Shizhe Zhang, Jingsong Liang, Yingqi Zheng, Peizhi Tang, Minghui Lin, Yuquan Xue, Xiaofeng Wang, Zheng Zhu, Wanhua Li, Ziwei Wang</sub><br>
   LoopEngine 用机器人部署时自己采集的轨迹训练策略。它先模仿成功尝试，再将试验结果与同组及上一轮的结果比较，让失败也能提供训练信号。更新后的策略负责采集下一批经验。作者在仿真和真机操作中评估了这个循环。
@@ -227,6 +230,9 @@ _收录模型、策略或世界模型的持久更新；当主要改进对象是�
 
 _收录所学知识的持久存储、修订、巩固与检索；依据智能体记住并复用的内容如何变化进行分类。_
 
+- **Self-Shot In-Context Learning for Robot-Use Agents** (2026-12-12) · *arXiv preprint* · `L2 Self-Improving` `paper` ![Open-source](https://img.shields.io/badge/Open--source-2ea44f?style=flat-square) ![Real-machine](https://img.shields.io/badge/Real--machine-0969da?style=flat-square) ![Simulation](https://img.shields.io/badge/Simulation-8250df?style=flat-square). [Paper](https://arxiv.org/abs/2612.20074) · [Project](https://ai-nuts.github.io/self-shot/) · [Code](https://github.com/ai-nuts/self-shot-code)<br>
+  <sub><b>作者:</b> Qihao Zhao, Zeyang Guan, Yangyu Huang, Yalun Dai, Lingao Xiao, Rui Gong, Haozhe Du, Xuehui Yu, Hao Li, Yunqi Cao, Luming Zhan, Ye Lu, Haowen Bai, Scarlett Li, Kim-Hui Yap</sub><br>
+  Self-Shot 从执行轨迹中找出成功的夹爪交互片段，即使整个回合失败也能留下示范。后续尝试可以更新或淘汰这些示范，模型权重保持固定。在 42 项 RoboDojo 仿真任务上，计入最初尚无示范的尝试后，平均进度分从 40.9 升至 53.8。
 - **WB-RSI: Recursive Self-Improvement for Humanoid Whole-Body Manipulation through World-Model Planning and Active Perception** (2026-11-30) · *arXiv preprint* · `L2 Self-Improving` `paper` ![Closed-source](https://img.shields.io/badge/Closed--source-d73a49?style=flat-square) ![Real-machine](https://img.shields.io/badge/Real--machine-0969da?style=flat-square) ![Simulation](https://img.shields.io/badge/Simulation-8250df?style=flat-square). [Paper](https://arxiv.org/abs/2611.41697) · [Project](https://ytydt-reuz.github.io/WB-RSI-Website/)<br>
   <sub><b>作者:</b> Yutian Zhang, Siyuan Ma, Runhan Huang, Hanyu Zhu, Yudong Gao, Boshi Zhang, Fenghua Zhang, Yuhang Ming, Haozhen Chi, Dibo Hou, Xiaojin Huang, Qiaojun Yu</sub><br>
   WB-RSI 固定模型权重，把验证过的恢复动作、预防失败的规则和技能留给下一轮部署。在仿真中，多轮积累提高了完成率，也减少了模型调用。另在宇树 G1 真机上，完整系统在五项任务中的平均成功率为 90%。
@@ -252,6 +258,12 @@ _收录所学知识的持久存储、修订、巩固与检索；依据智能体�
 
 _收录技能或行为的获取、精炼、组合与复用；依据智能体可执行能力库的变化进行分类。_
 
+- **RehearseBot: Specification-Grounded Rehearsal in Physical Sandboxes for Agentic Manipulation** (2026-12-15) · *arXiv preprint* · `L1 Adaptive` `paper` ![Closed-source](https://img.shields.io/badge/Closed--source-d73a49?style=flat-square) ![Simulation](https://img.shields.io/badge/Simulation-8250df?style=flat-square). [Paper](https://arxiv.org/abs/2612.24939)<br>
+  <sub><b>作者:</b> Jixin Yan, Simon Sinong Zhan, Yiyan Peng, Feishi Wang, Changhe Chen, Xiangyu Shi, Philip Wang, Ruohan Zhang, Manling Li, Qi Zhu</sub><br>
+  RehearseBot 在场景的仿真副本中预演程序，根据反馈修复后再执行。在八项长时序仿真任务上，完整系统成功率为 75%，最强对照为 40%。论文设计了可跨回合保留修复方案的技能库，但明确说明尚未评估技能复用。L1 对应实验验证的回合内适应。
+- **ARISE: Rehearsing Robot Actions with a Self-Evolving Stage-Structured Skill Tree** (2026-12-15) · *arXiv preprint* · `L2 Self-Improving` `paper` ![Closed-source](https://img.shields.io/badge/Closed--source-d73a49?style=flat-square) ![Real-machine](https://img.shields.io/badge/Real--machine-0969da?style=flat-square) ![Simulation](https://img.shields.io/badge/Simulation-8250df?style=flat-square). [Paper](https://arxiv.org/abs/2612.24235)<br>
+  <sub><b>作者:</b> Mu Huang, Yubin Hu, Liangjun Xing, Kerui Ren, Tao Lu, Bo Dai, Yinghao Xu</sub><br>
+  ARISE 从轨迹中定位操作失败的阶段，修订该阶段跨任务共享的技能说明，验证后保留。离线更新三轮后，冻结策略在 RoboTwin 2.0 Hard 上的成功率提升了 17.4 个百分点。作者还在 Franka FR3 真机上测试了技能树迁移。
 - **SteeringRSI: Self-Improving Steering for Persistent Deployment of Generalist Robot Policies** (2026-12-05) · *arXiv preprint* · `L2 Self-Improving` `paper` ![Closed-source](https://img.shields.io/badge/Closed--source-d73a49?style=flat-square) ![Real-machine](https://img.shields.io/badge/Real--machine-0969da?style=flat-square) ![Simulation](https://img.shields.io/badge/Simulation-8250df?style=flat-square). [Paper](https://arxiv.org/abs/2612.08756) · [Project](https://rip4kobe.github.io/SteeringRSI/)<br>
   <sub><b>作者:</b> Zhuo Li, Zheng Sun, Dijia Zhan, Zhihao Li, Yiming Chen, Dianxi Li, Zhipeng Dong, Fei Chen</sub><br>
   SteeringRSI 固定底层策略，从部署经验中学习如何筛选和修正动作，并将有效方法存入技能库。作者以空技能库作对照。在两种真机平台上，从仿真继承的技能都提高了两项测试任务的零样本成功率。
@@ -283,6 +295,12 @@ _收录技能或行为的获取、精炼、组合与复用；依据智能体可�
 
 _收录可变的中间件、工具、上下文、编排与运行时基础设施；当改进对象是智能体外部系统时归入此类。_
 
+- **Thinker-RSI: A Self-Improving Agentic Harness for Humanoid Robot** (2026-12-11) · *arXiv preprint* · `L2 Self-Improving` `paper` ![Closed-source](https://img.shields.io/badge/Closed--source-d73a49?style=flat-square) ![Real-machine](https://img.shields.io/badge/Real--machine-0969da?style=flat-square) ![Simulation](https://img.shields.io/badge/Simulation-8250df?style=flat-square). [Paper](https://arxiv.org/abs/2612.18668) · [Project](https://thinkercosmos.ubtrobot.com/thinker-rsi/)<br>
+  <sub><b>作者:</b> Thinker Team, Peng Gao, Jichao Jiao, Wenhao Li, Chen Liao, Daqin Luo, Zihao Mao, Baiyu Pan, Xiao Ren, Jiyuan Wang, Yiming Wang, Xiongwei Zhao, Yu Zheng</sub><br>
+  Thinker-RSI 利用执行记录修订技能选择与失败恢复策略，另用执行反馈改进底层策略。实验覆盖仿真与优必选人形机器人，论文区分了技能调度和动作执行两个改进对象。
+- **LoopROS: A Deployable Embodied Recursive Self-Improvement Framework Based on Logical and Physical Constraints** (2026-12-10) · *arXiv preprint* · `L2 Self-Improving` `paper` ![Closed-source](https://img.shields.io/badge/Closed--source-d73a49?style=flat-square) ![Real-machine](https://img.shields.io/badge/Real--machine-0969da?style=flat-square) ![Simulation](https://img.shields.io/badge/Simulation-8250df?style=flat-square). [Paper](https://arxiv.org/abs/2612.16642) · [Project](https://loopmaster.ai/loopros/?lang=en)<br>
+  <sub><b>作者:</b> Meilin Suo, Jun Xie, Junliang Zhang, Huanxu Lin, Yangguang Sun, Zechen Bai, XiaoGuang Ma</sub><br>
+  LoopROS 把验证过的运动修正和任务规则留给后续回合，并在执行中分段调整轨迹。作者报告 RoboDojo 成功率为 80.33%，另在三项双臂真机任务上各完成了十次成功试验。
 - **R²SI: Recursive Robot Self-Improvement for Generalizable Embodied Agents** (2026-12-07) · *arXiv preprint* · `L2 Self-Improving` `paper` ![Open-source](https://img.shields.io/badge/Open--source-2ea44f?style=flat-square) ![Simulation](https://img.shields.io/badge/Simulation-8250df?style=flat-square). [Paper](https://arxiv.org/abs/2612.11024) · [Project](https://r2si.worldscape.io/) · [Code](https://github.com/manifoldai-research/R2SI)<br>
   <sub><b>作者:</b> Honglin Zhang, Xvyuan Liu, Zhaolu Wang, Wentao Jiang, Zhiheng Zheng, Yuwei Du, Chunjia Zhu, Zinuo Zhang, Changxi Wen, Shengyuan Wang, Xiaoqian Qi, Xin Jin, Zhaokun Yue, Haisheng Su, Wei Wu, Fengli Xu, Chen Gao, Yong Li</sub><br>
   R²SI 根据执行轨迹修订跨任务共享的指令、Python 工具和运行设置，模型权重保持固定。在未参与修订和版本选择的八项任务上，成功率为 60%。另一组迁移实验使用仿真 Panda 机械臂，十项 RoboCasa365 任务的成功率从 62% 升至 72%。
